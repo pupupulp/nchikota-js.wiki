@@ -1,4 +1,4 @@
-Welcome to the nchikota-js wiki!
+# Welcome to the nchikota-js wiki!
 
 # nchikota-js
 
